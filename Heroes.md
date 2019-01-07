@@ -1,0 +1,17 @@
+Theory crafting or complete character abilities should all be here, along with lore and etc.
+
+# Freddy 
+
+## Lore 
+
+The man who abandoned the barren snow-land named Montreal lived a peaceful life in StanfordSuperiorsVille. Returning once more to Montreal to visit CnTMarket, a market containing rare asian goods, he received news that his brother has been impersonating him in the back of his parents' car. Victim of identity theft, Freddy set out on a quest to reclaim his stolen identity.
+
+## Abilities
+- Auto Attack:
+- A:
+- B:
+- Mine:
+
+# Sam
+
+# Tyguy
