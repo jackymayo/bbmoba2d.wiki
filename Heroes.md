@@ -1,5 +1,11 @@
 Theory crafting or complete character abilities should all be here, along with lore and etc.
 
+Table of Contents
+-----------------
+* [Freddy](#freddy)
+    * [Lore](#lore)
+    * [Abilities](#abilities)
+
 # Freddy 
 
 ## Lore 
