@@ -1,4 +1,0 @@
-- Auto Attack:
-- A:
-- B:
-- Mine:
