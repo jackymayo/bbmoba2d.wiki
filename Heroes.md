@@ -5,6 +5,12 @@ Table of Contents
 * [Freddy](#freddy)
     * [Lore](#lore)
     * [Abilities](#abilities)
+* [Sam](#sam)
+    * [Lore](#lore)
+    * [Abilities](#abilities)
+* [Tyguy](#tyguy)
+    * [Lore](#lore)
+    * [Abilities](#abilities)
 
 # Freddy 
 
