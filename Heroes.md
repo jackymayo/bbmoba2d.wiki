@@ -19,10 +19,10 @@ Table of Contents
 The man who abandoned the barren snow-land named Montreal lived a peaceful life in StanfordSuperiorsVille. Returning once more to Montreal to visit CnTMarket, a market containing rare asian goods, he received news that his brother has been impersonating him in the back of his parents' car. Victim of identity theft, Freddy set out on a quest to reclaim his stolen identity.
 
 ## Abilities
-- Auto Attack:
-- A:
-- B:
-- Mine:
+- Auto Attack: Flexing on the haters: Target wai lun lau gets FLEXED on
+- A:Flexing on the haters: Target wai lun lau gets FLEXED on
+- B:Flexing on the haters: Target wai lun lau gets FLEXED on
+- Mine:Flexing on the haters: Target wai lun lau gets FLEXED on
 
 # Sam
 
