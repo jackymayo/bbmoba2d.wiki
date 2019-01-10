@@ -23,6 +23,17 @@ The man who abandoned the barren snow-land named Montreal lived a peaceful life 
 - A: Feels good man:  Allied units around fredy receive a boost to movement speed and attack speed
 - B: Pepegas: Skill shot that if it hits an enemy, lowers their defense
 - Mine: Impossibru: Stepping on this mine reduces vision or teemo blinds
+# Jacky
+## Lore
+
+Unlike most men, Jacky had obtained enlightenment. To better his brethren, he roamed the land challenging individuals and their view on life with his patented Bee Fly technique. Ridiculed by his fellow man, he set out on a quest to prove his wisdom.
+
+## Abilities
+- Auto Attack: Bee Fly: Standard skill shot that hits minions, have the Twisted Fate pick a card mechanic but its a bee or fly instead. Bee does X% more damage while fly has a % slow
+- A: Walking downtown while Jacky asks Bee Fly about every girl he sees: A cone of bee fly autos but each projectile has a 50% 50% chance of being a bee or fly
+- B: I want to be Neenja: Stealths until hit or next auto
+- Mine: Why you gotta expose me? : Debuffs opponent with the exposed status (They take X% more damage)
+
 # Sam
 
 # Tyguy
