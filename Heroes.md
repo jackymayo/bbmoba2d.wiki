@@ -5,6 +5,9 @@ Table of Contents
 * [Freddy](#freddy)
     * [Lore](#lore)
     * [Abilities](#abilities)
+* [Jacky](#jacky)
+    * [Lore](#lore)
+    * [Abilities](#abilities)
 * [Sam](#sam)
     * [Lore](#lore)
     * [Abilities](#abilities)
@@ -24,6 +27,7 @@ The man who abandoned the barren snow-land named Montreal lived a peaceful life 
 - B: Pepegas: Skill shot that if it hits an enemy, lowers their defense
 - Mine: Impossibru: Stepping on this mine reduces vision or teemo blinds
 # Jacky
+
 ## Lore
 
 Unlike most men, Jacky had obtained enlightenment. To better his brethren, he roamed the land challenging individuals and their view on life with his patented Bee Fly technique. Ridiculed by his fellow man, he set out on a quest to prove his wisdom.
