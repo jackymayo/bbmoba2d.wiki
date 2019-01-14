@@ -40,4 +40,14 @@ Unlike most men, Jacky had obtained enlightenment. To better his brethren, he ro
 
 # Sam
 
+## Lore
+
+A young fighter ready to brawl it out on the battlefield of intellect with his empowered rhetoric. Young children and women once feared his ferocious behavior, but he's been tamed by a female. He has set out on a quest to regain his edge.
+
+## Abilities
+- Auto Attack: I'll be there at 10 tomorrow: A regular skillshot autoattack except it has a delay of X seconds before firing
+- A: Hits you with the hard R: Two projectiles fly out (In the shape of an R) that apply the shocked debuff, a debuff slows and increases damage taken
+- B: Dead Cellphone: Movement speed boost and X% chance to dodge attacks
+- Mine: Sudden Roast: Applies a burning DoT
+
 # Tyguy
