@@ -17,6 +17,13 @@ Table of Contents
 
 # Freddy 
 
+## Visual Identity
+
+![Tree man](https://dummyimage.com/32x32/d95764/639cff.png&text=+Fr)
+
+`#D95764`
+`#639CFF`
+
 ## Lore 
 
 The man who abandoned the barren snow-land named Montreal lived a peaceful life in StanfordSuperiorsVille. Returning once more to Montreal to visit CnTMarket, a market containing rare asian goods, he received news that his brother has been impersonating him in the back of his parents' car. Victim of identity theft, Freddy set out on a quest to reclaim his stolen identity.
@@ -27,6 +34,13 @@ The man who abandoned the barren snow-land named Montreal lived a peaceful life 
 - B: Pepegas: Skill shot that if it hits an enemy, lowers their defense
 - Mine: Impossibru: Stepping on this mine reduces vision or teemo blinds
 # Jacky
+
+## Visual Identity
+
+![Yale blue](https://dummyimage.com/32x32/213249/ffffff.png&text=+Ja)
+
+`#213249`
+`#FFFFFF`
 
 ## Lore
 
@@ -39,6 +53,13 @@ Unlike most men, Jacky had obtained enlightenment. To better his brethren, he ro
 - Mine: Why you gotta expose me? : Debuffs opponent with the exposed status (They take X% more damage)
 
 # Sam
+
+## Visual Identity
+
+![Frog-shirt sorcerer](https://dummyimage.com/32x32/467917/b69445.png&text=+Sa)
+
+`#467917`
+`#B69445`
 
 ## Lore
 
