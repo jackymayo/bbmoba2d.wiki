@@ -14,6 +14,9 @@ Table of Contents
 * [Tyguy](#tyguy)
     * [Lore](#lore)
     * [Abilities](#abilities)
+* [KT](#kevintrain)
+    * [Lore](#lore)
+    * [Abilities](#abilities)
 
 # Freddy 
 
@@ -66,9 +69,30 @@ Unlike most men, Jacky had obtained enlightenment. To better his brethren, he ro
 A young fighter ready to brawl it out on the battlefield of intellect with his empowered rhetoric. Young children and women once feared his ferocious behavior, but he's been tamed by a female. He has set out on a quest to regain his edge.
 
 ## Abilities
+
 - Auto Attack: I'll be there at 10 tomorrow: A regular skillshot autoattack except it has a delay of X seconds before firing
 - A: Hits you with the hard R: Two projectiles fly out (In the shape of an R) that apply the shocked debuff, a debuff slows and increases damage taken
 - B: Dead Cellphone: Movement speed boost and X% chance to dodge attacks
 - Mine: Sudden Roast: Applies a burning DoT
 
 # Tyguy
+
+# Kevin Tran
+
+## Lore 
+
+Montreal has no shortage of ruthless people, but few as ruthless as Kevin Tran, known to all as KT.
+Bearing his infamous hairline familiar to all, this man has spent untold years searching for the right waifu. 
+
+KT was a very different person. For as long as he could remember, he had been in search of a purpose. Feeling alienated by the repulsiveness of other people's pictures, he preferred to soak up perfection and symmetry where he could find it. This drive brought him to a standard that nobody could hope to achieve in their lifetime.
+
+One day, however, his mother ventured into his lair shouting "you're never going to date anyone at this rate!", and destroyed his hard drive containing years of research on waifu symmetry. **W O K E** from this experience, a now humbled KT, set out to find the 3D girl of his dreams.
+
+ 
+## Abilities
+
+- Auto Attack: Overuse :maximwhatsthis: : shoots maximwhatsthis.
+- A: **"That's like a 6.5/10"**: Gives a mediocre rating on girls that his enemies believe are bees. Lower their strength and mana.
+- B: **Organ's decay**: Roots himself but also silences, damages anybody around him. In addition, any channel abilities are also interrupted.
+- Mine: Waifu pics: Charms an opponent in place.
+
