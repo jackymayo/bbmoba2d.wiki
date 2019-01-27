@@ -93,6 +93,6 @@ One day, however, his mother ventured into his lair shouting "you're never going
 
 - `Auto Attack`: **Overuse maximwhatsthis** : shoots maximwhatsthis.
 - `A`: **"That's like a 6.5/10"**: Gives a mediocre rating on girls that his enemies believe are super bees. Damage and lower their strength and stamina.
-- `B`: **Organs decay**: Roots himself but also silences, damages anybody around him. In addition, any channel abilities are also interrupted.
+- `B`: **Organs decay**: Roots himself but also silences and damages anybody around him. In addition, any channel abilities are also interrupted.
 - `Mine`: **Waifu pics**: Charms an opponent in place.
 
