@@ -32,10 +32,11 @@ Table of Contents
 The man who abandoned the barren snow-land named Montreal lived a peaceful life in StanfordSuperiorsVille. Returning once more to Montreal to visit CnTMarket, a market containing rare asian goods, he received news that his brother has been impersonating him in the back of his parents' car. Victim of identity theft, Freddy set out on a quest to reclaim his stolen identity.
 
 ## Abilities
-- Auto Attack: Can I see a POGGERS in the chat. This auto attack goes through minions, but deals reduced damaged to everything it hits(kinda like old ezreal ult, so 10% after each thing) but has a 50% chance of dealing full damage to an enemy champion
-- A: Feels good man:  Allied units around fredy receive a boost to movement speed and attack speed
-- B: Pepegas: Skill shot that if it hits an enemy, lowers their defense
-- Mine: Impossibru: Stepping on this mine reduces vision or teemo blinds
+- Auto Attack: **POGGERS**. This auto attack goes through minions, but deals reduced damaged to everything it hits(kinda like old ezreal ult, so 10% after each thing) but has a 50% chance of dealing full damage to an enemy champion
+- A: **Hmmmm**:  Politely tell someone that they are wrong. Shoots a line skillshot that collides and damages on first body hit.
+- B: **Gotta go back**: Point and click to teleport to a location. Deal damage to nearby enemies in initial location.
+- Mine: **Impossibru**: Stepping on this mine reduces vision or teemo blinds
+
 # Jacky
 
 ## Visual Identity
